@@ -1,8 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Articles | Nityananda Mahala</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I Automated Daily MIS Reporting in Plastic Extrusion Using Excel VBA</title>
+<meta name="description" content="How an Excel VBA-based workflow can automate daily MIS reporting in plastic extrusion operations.">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#f5f8fb;color:#172b3a;font-family:Arial,Helvetica,sans-serif}.card{width:min(680px,100%);padding:clamp(26px,6vw,48px);border:1px solid #dce6ed;border-radius:20px;background:#fff;box-shadow:0 16px 45px rgba(20,45,65,.08)}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#1688c4}.pill{display:inline-block;margin-left:8px;padding:5px 9px;border-radius:30px;background:#e4f5ec;color:#16784a;font-size:10px;font-weight:900}h1{font-size:clamp(30px,6vw,44px);margin:12px 0;line-height:1.1}p{color:#5b6c78;line-height:1.7}.back{display:inline-block;margin-top:18px;color:#1688c4;font-weight:800;text-decoration:none}
-</style></head><body><main class="card"><div class="eyebrow">NITYANANDA MAHALA · KNOWLEDGE &amp; EXPERIENCE</div><h1>My Articles <span class="pill">NEW</span></h1><p>I will be sharing practical articles, lessons and experiences from manufacturing operations, plant setup, production improvement, Excel automation and business analytics here.</p><p><strong>First articles are coming soon.</strong> Please check back for new updates.</p><a class="back" href="index.html">← Back to Portfolio</a></main></body></html>
+:root{--navy:#0b1d2a;--blue:#0b6f9e;--green:#16856a;--ink:#172b38;--muted:#5d6c75;--line:#e4ebef;--bg:#f5f8fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.75}
+.top{background:var(--navy);padding:18px 5vw}.top a{color:#fff;text-decoration:none;font-weight:700}
+main{width:min(900px,92%);margin:0 auto;padding:36px 0 70px}
+.heroimg{width:100%;display:block;border-radius:16px;box-shadow:0 14px 38px rgba(11,29,42,.13)}
+.kicker{margin-top:30px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.16;letter-spacing:-.8px;color:var(--navy);margin:12px 0 14px}
+.deck{font-size:18px;color:var(--muted);margin:0 0 30px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(22px,5vw,48px);box-shadow:0 8px 26px rgba(11,29,42,.045)}
+h2{font-size:25px;line-height:1.3;color:var(--navy);margin:34px 0 12px}
+p{margin:0 0 17px;color:#42545f}ul{padding-left:24px;margin:10px 0 22px}li{margin:9px 0;color:#42545f}
+strong{color:#203a49}.callout{padding:18px 20px;background:#eff7f5;border-left:4px solid var(--green);border-radius:0 10px 10px 0;margin:22px 0;color:#35564c}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+.back{display:inline-block;margin-top:28px;color:var(--blue);font-weight:800;text-decoration:none}
+@media(max-width:600px){main{padding-top:20px}article{padding:22px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">← Back to Portfolio</a></header>
+<main>
+<img class="heroimg" src="assets/excel-vba-daily-mis-reporting.jpg" alt="Excel VBA article cover showing a production MIS dashboard in a plastic extrusion plant">
+<div class="kicker">Manufacturing · Excel VBA · Process Automation</div>
+<h1>How I Automated Daily MIS Reporting in Plastic Extrusion Using Excel VBA (From 2 Hours to 1 Click)</h1>
+<p class="deck">A practical look at using Excel VBA automation to streamline daily production reporting in a plastic extrusion environment.</p>
+<article>
+<p>In high-volume manufacturing environments like hygiene film extrusion, accurate daily production data is critical. Plant managers, shift engineers, and operations teams rely heavily on Management Information System (MIS) reports to track throughput, waste percentage, machine downtime, and Overall Equipment Effectiveness (OEE).</p>
+<p>However, in many plants, generating these daily reports remains a painful, manual process.</p>
+
+<h2>The Operational Challenge</h2>
+<p>At many manufacturing facilities, shift operators and supervisors record raw production metrics manually on paper logsheets or basic spreadsheets. At the end of every 12-hour or 8-hour shift, someone has to:</p>
+<ul>
+<li>Collect raw logs from multiple extrusion and printing lines.</li>
+<li>Manually consolidate production tonnage, resin consumption, and scrap metrics.</li>
+<li>Calculate downtime categories, runtime efficiency, and OEE manually.</li>
+<li>Re-enter data into master reporting files to email senior leadership.</li>
+</ul>
+<p>This manual process routinely wasted <strong>1.5 to 2 hours every single day</strong>. Worse, it led to human entry errors, delayed shift handovers, and reactive decision-making.</p>
+
+<h2>The Solution: Building a Custom Excel VBA Automation Tool</h2>
+<p>To eliminate redundant workload and establish real-time reporting accuracy, I designed a custom <strong>VBA-driven Automated MIS Dashboard</strong> specifically optimized for extrusion plant operations.</p>
+<p>Here is how the automated workflow operates:</p>
+<ul>
+<li><strong>Automated Data Consolidation:</strong> Raw shift data is imported or entered into standardized digital forms with built-in validation checks.</li>
+<li><strong>One-Click Processing:</strong> With a single button click, a background VBA macro parses raw records, maps materials against SAP PP production orders, and calculates net output.</li>
+<li><strong>Instant OEE &amp; Downtime Tracking:</strong> The tool automatically categorizes planned vs. unplanned downtime and outputs accurate Availability, Performance, and Quality metrics.</li>
+<li><strong>Automated Output:</strong> The macro auto-generates clean, visual PDF shift summaries ready for automated email distribution to management.</li>
+</ul>
+
+<h2>The Results &amp; Impact</h2>
+<p>Implementing this automated reporting framework delivered immediate operational gains:</p>
+<ul>
+<li><strong>90% Reduction in Reporting Time:</strong> Processing daily MIS reports dropped from 2 hours down to less than 10 seconds.</li>
+<li><strong>Zero Data Entry Errors:</strong> Pre-programmed formula logic and input restrictions eliminated copy-paste errors.</li>
+<li><strong>Faster Shift Handovers:</strong> Shift supervisors redirected their saved time toward shop-floor troubleshooting, 5S compliance, and process optimization.</li>
+<li><strong>Clearer Insights:</strong> Real-time visibility into machine downtime enabled engineering teams to target root causes faster.</li>
+</ul>
+
+<h2>Key Takeaway for Manufacturing Leaders</h2>
+<p>Data-driven manufacturing does not always require expensive, complex enterprise software overhauls. By leveraging tailored <strong>Excel VBA macros, smart database structuring, and automated dashboards</strong>, plant managers can streamline daily reporting, save hundreds of man-hours annually, and boost operational productivity.</p>
+<hr>
+<p><em>Are you looking to automate manual daily reporting, OEE tracking, or MIS dashboards in your manufacturing operations? Feel free to reach out via DM or check my LinkedIn Services page.</em></p>
+</article>
+<a class="back" href="index.html#my-articles">← Back to My Articles</a>
+</main>
+</body>
+</html>
