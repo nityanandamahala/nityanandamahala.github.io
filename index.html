@@ -218,6 +218,37 @@ section{padding:62px 0}
 @media(max-width:900px){.portfolio-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.portfolio-project-grid{grid-template-columns:1fr}.portfolio-project-card{min-height:260px;padding:23px}}
 </style>
+
+<style>
+.greenfield-achievement{display:flex;flex-direction:column;gap:6px;margin:22px 0 18px;padding:17px 20px;border:1px solid #b9d5e5;border-left:5px solid #1674a5;border-radius:13px;background:linear-gradient(110deg,#f0f8fc,#ffffff);text-decoration:none;box-shadow:0 8px 22px rgba(18,54,78,.07);max-width:720px}
+.greenfield-achievement .achievement-label{font-size:10px;letter-spacing:.14em;font-weight:850;color:#17658c}
+.greenfield-achievement strong{font-size:17px;line-height:1.35;color:#17364b}
+.greenfield-achievement>span:last-child{font-size:12px;font-weight:700;color:#557083}
+.greenfield-achievement:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,54,78,.12)}
+@media(max-width:650px){.greenfield-achievement{margin:18px 0;padding:15px}.greenfield-achievement strong{font-size:15px}}
+</style>
+
+
+<style id="greenfield-featured-project">
+.greenfield-featured{margin:28px 0 34px;padding:clamp(22px,4vw,38px);border:1px solid #cbdde7;border-radius:20px;background:linear-gradient(135deg,#f2f8fb 0%,#fff 68%);box-shadow:0 14px 38px rgba(11,29,42,.07)}
+.greenfield-featured-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.greenfield-featured-label{font-size:11px;letter-spacing:.14em;font-weight:900;color:#13749c;text-transform:uppercase}
+.greenfield-featured-year{font-size:12px;font-weight:800;color:#5d7180;background:#e6f0f5;border-radius:30px;padding:6px 12px}
+.greenfield-featured h3{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:8px 0 12px;color:#102b3b}
+.greenfield-featured>p{max-width:900px;color:#536675;margin:0;font-size:15px;line-height:1.75}
+.greenfield-featured-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:24px}
+.greenfield-featured h4{font-size:15px;margin:0 0 9px;color:#163d52}
+.greenfield-featured ul{margin:0;padding-left:19px;color:#526675;font-size:14px}
+.greenfield-featured li{margin:6px 0}
+.greenfield-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.greenfield-metric{padding:15px;border-radius:12px;background:#fff;border:1px solid #dce7ed}
+.greenfield-metric b{display:block;font-size:24px;line-height:1.15;color:#0b6f9e}
+.greenfield-metric span{font-size:11px;color:#617484;font-weight:700}
+.greenfield-featured-link{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:11px 16px;border-radius:9px;background:#0b6f9e;color:#fff!important;font-size:13px;font-weight:850;text-decoration:none!important}
+.greenfield-featured-link:hover{background:#084e70}
+@media(max-width:760px){.greenfield-featured-grid{grid-template-columns:1fr}.greenfield-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
 </head>
 <body>
 <header><div class="wrap nav"><div class="logo">NITYANANDA MAHALA</div><nav class="navlinks">
@@ -299,7 +330,30 @@ section{padding:62px 0}
   <div class="container">
     <div class="section-kicker">Selected Projects</div>
     <h2>Projects &amp; Practical Solutions</h2>
-    <p class="section-intro">A selection of manufacturing systems, Excel automation and client work built around practical business requirements.</p>
+    <p class="section-intro">A selection of manufacturing projects, operational systems and practical business solutions.</p>
+
+    <article class="greenfield-featured">
+      <div class="greenfield-featured-top"><span class="greenfield-featured-label">Featured Project · Greenfield Execution</span><span class="greenfield-featured-year">2025</span></div>
+      <h3>Greenfield Topsheet Line Installation</h3>
+      <p>Led the setup of a new Topsheet production line at RSPL Limited, covering pre-installation readiness, equipment procurement and deployment, machine erection, commissioning, production stabilization and operational handover.</p>
+      <div class="greenfield-featured-grid">
+        <div><h4>Project Leadership &amp; Execution</h4><ul>
+          <li>Planned utilities and arranged required tools and supporting equipment before machine arrival.</li>
+          <li>Coordinated mechanical erection, alignment, utility connections, dry and wet trials, and OEM support.</li>
+          <li>Built and trained a production team of 12 operators and 1 shift in-charge; supported recruitment and employee empowerment.</li>
+          <li>Developed SOPs, Work Instructions and an integrated Excel-based production management and one-click reporting system.</li>
+          <li>Collaborated with R&amp;D on product development.</li>
+        </ul></div>
+        <div><h4>Production Improvements</h4><div class="greenfield-metrics">
+          <div class="greenfield-metric"><b>50 MPM</b><span>Machine speed · from 30–35 MPM</span></div>
+          <div class="greenfield-metric"><b>12% → 16%</b><span>Open area</span></div>
+          <div class="greenfield-metric"><b>85%+</b><span>OEE · from 60%</span></div>
+          <div class="greenfield-metric"><b>&lt;1%</b><span>Flashing rejection · from 27%</span></div>
+        </div></div>
+      </div>
+      <a class="greenfield-featured-link" href="projects/greenfield-topsheet.html">Explore Full Case Study <span aria-hidden="true">→</span></a>
+    </article>
+
     <div class="project-grid portfolio-project-grid">
       <a class="portfolio-project-card" href="projects/production-control.html">
         <span class="portfolio-project-number">01 · EXCEL AUTOMATION</span>
